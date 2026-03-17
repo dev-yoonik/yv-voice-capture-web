@@ -1,0 +1,33 @@
+{
+  "name": "yv-voice-capture-web",
+  "version": "1.0.0",
+  "description": "A web component for recording voice and producing WAV audio files.",
+  "main": "./js/dist/youverse-voice-capture.min.js",
+  "module": "./js/dist/youverse-voice-capture.min.js",
+  "unpkg": "./js/dist/youverse-voice-capture.min.js",
+  "jsdelivr": "./js/dist/youverse-voice-capture.min.js",
+  "types": "./js/ts/youverse-voice-capture.d.ts",
+  "exports": {
+    ".": {
+      "import": "./js/dist/youverse-voice-capture.min.js",
+      "types": "./js/ts/youverse-voice-capture.d.ts",
+      "require": "./js/dist/youverse-voice-capture.min.js",
+      "default": "./js/dist/youverse-voice-capture.min.js"
+    }
+  },
+  "keywords": [
+    "Youverse",
+    "Web Component",
+    "voice-capture",
+    "voice-recorder",
+    "wav",
+    "js"
+  ],
+  "author": "Yoonik dev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dev-yoonik/yv-voice-capture-web.git"
+  },
+  "homepage": "https://www.youverse.id"
+}

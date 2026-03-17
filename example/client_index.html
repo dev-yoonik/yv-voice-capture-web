@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Youverse Voice Capture</title>
+  <script src="../js/dist/youverse-voice-capture.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <div>
+    <youverse-voice-capture license="Your.Jwt.License" locale="en" />
+  </div>
+</body>
+
+<script>
+  const EVENT_TYPES = {
+    YV_VOICE_EVENT: "YV_VOICE_EVENT",
+  };
+
+  document.addEventListener(EVENT_TYPES.YV_VOICE_EVENT, function (event) {
+    console.log("YV_VOICE_EVENT", event.detail);
+    // event.detail contains: { audio: Blob, metadata: Object }
+
+    // Example: Download the recorded audio
+    /* const url = URL.createObjectURL(event.detail.audio);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'recording.wav';
+    a.click(); */
+  });
+</script>
+
+</html>
